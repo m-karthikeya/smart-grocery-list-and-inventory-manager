@@ -1,0 +1,21 @@
+name,category,quantity,unit,minStock,expiryDate
+Rice,Grains,15,kg,5,
+Toor Dal,Grains,4,kg,1,2026-12-31
+Milk,Dairy,1,L,2,2026-06-02
+Tomatoes,Vegetables,0,kg,1,
+Bread,Other,1,pcs,1,2026-06-05
+Paneer,Dairy,200,g,500,2026-06-10
+Potatoes,Vegetables,5,kg,2,
+Onions,Vegetables,6,kg,2,
+Apples,Other,10,pcs,5,
+Bananas,Other,12,pcs,6,
+Yogurt,Dairy,4,pcs,2,2026-06-08
+Butter,Dairy,2,pcs,1,2026-08-15
+Cheese,Dairy,3,pcs,1,2026-09-01
+Pasta,Grains,5,pcs,2,2027-05-10
+Olive Oil,Other,2,L,1,2027-11-20
+Salt,Other,1,kg,0,
+Sugar,Other,3,kg,1,
+Tea Powder,Other,500,g,200,2027-02-01
+Coffee,Other,200,g,50,2027-03-15
+Biscuits,Snacks,10,pcs,3,2026-10-10
